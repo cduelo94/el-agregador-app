@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --paper: #f4efe6;
+    --paper-edge: #e7dfce;
+    --ink: #1a1a1a;
+    --accent: #8b0000;
+  }
+
+  html { font-family: Georgia, 'Times New Roman', serif; }
+
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+  }
+}
+
+@layer utilities {
+  .font-masthead {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+  }
+  .border-double-rule {
+    border-top: 4px double #2a2a2a;
+  }
+}
